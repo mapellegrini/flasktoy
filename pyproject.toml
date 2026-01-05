@@ -8,7 +8,9 @@ version = "0.1.0"
 description = "Flask toy web server"
 requires-python = ">=3.12"
 dependencies = [
-    "flask>=3.0.0",
+    "flask==3.0.3",
+    "werkzeug==3.0.3",
+    "requests==2.32.4"
 ]
 
 [project.optional-dependencies]

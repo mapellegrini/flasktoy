@@ -37,3 +37,6 @@ def test_hello_world_with_requests():
     finally:
         # Shutdown the server
         server.shutdown()
+
+def test_misc():
+    assert 1 ==1
