@@ -10,21 +10,21 @@ import sys
 def main():
     """Connect to the hello_world endpoint and display the response."""
     url = "http://localhost:5000/hello_world"
-    
+
     try:
         print(f"Connecting to {url}...")
         response = requests.get(url)
-        
+
         # Check if the request was successful
         response.raise_for_status()
-        
+
         # Get the response data
         data = response.json()
-        
+
         # Extract and print values
         for key, value in data.items():
             print(key, " --> ", value)
-        
+
     except requests.exceptions.ConnectionError:
         print(f"Error: Could not connect to {url}")
         print("Make sure the Flask app is running on port 5000.")
